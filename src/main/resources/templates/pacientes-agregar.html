@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Pacientes - Nueva</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+<body>
+<div class="container">
+    <h1 class="mb-3">Ejemplo de app monolitica</h1>
+    <h2 class="mb-3">Nuevo Paciente</h2>
+
+    <form th:action="@{/pacientes/agregar}" th:object="${paciente}" method="post">
+        <label for="nombre" class="form-label">Nombre</label>
+        <input th:field="*{name}" type="text" placeholder="Ingrese nombre" class="form-control mb-3">
+        <label for="Diagnostico" class="form-label">Diagnostico</label>
+        <input th:field="*{diagnostic}" type="text" placeholder="Ingrese diagnostico" class="form-control mb-3">
+
+        <button type="submit" class="btn btn-outline-primary btn-sm">Agregar</button>
+        <a th:href="@{/pacientes}" class="btn btn-outline-danger btn-sm">Cancelar</a>
+    </form>
+</div>
+</body>
+</html>

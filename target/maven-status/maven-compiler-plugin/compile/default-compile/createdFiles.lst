@@ -1,0 +1,5 @@
+com/upiiz/EJE02/Models/Paciente.class
+com/upiiz/EJE02/Eje02Application.class
+com/upiiz/EJE02/Services/PacientesService.class
+com/upiiz/EJE02/Controllers/PacientesController.class
+com/upiiz/EJE02/Repositories/PacientesRepository.class
